@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Diary - Plant Language</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">plant-language</a>
+            <nav>
+                <a href="index.html">Home page</a>
+                <a href="article-detail.html">Maintenance Tips</a>
+                <a href="diary.html" class="active">Plant Diary</a>
+                <a href="market.html">Horticultural Market</a>
+            </nav>
+    
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="diary-section">
+            <h2>My Plant Diary</h2>
+            <p>Capture every moment of your plant's growth！</p>
+
+            <!-- 添加日记的表单 -->
+            <form id="diary-form" class="card">
+                <h3>Add a new diary</h3>
+                <div class="form-group">
+                    <label for="diary-title">title:</label>
+                    <input type="text" id="diary-title" placeholder="For example: My monstera has new leaves!" required>
+                </div>
+                <div class="form-group">
+                    <label for="diary-content">content:</label>
+                    <textarea id="diary-content" rows="4" placeholder="Record today's weather, watering situation, plant condition, etc." required></textarea>
+                </div>
+                <button type="submit" class="btn">Post a diary</button>
+            </form>
+
+            <!-- 日记列表容器 -->
+            <div id="diary-list" class="card-grid">
+                <!-- 示例卡片 -->
+                <div class="card">
+                    <img src="images/diary-monstera.jpg" alt="Tree Turtle">
+                    <h3>My Monstera Growth Diary</h3>
+                    <p>1 November 2023: Today I watered it thoroughly and placed it by the window with the best diffused light. Looking forward to it growing quickly!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 植语. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
